@@ -1,6 +1,11 @@
-Нейро-ЭВМ Медиа — медиа-направление бренда «Нейро-ЭВМ».
+# Нейро-ЭВМ Медиа
 
-Сайт: neuro-evm-media.ru (GitHub Pages, main/root).
-Направления: обложки, иллюстрации, пиксель-арт.
+- https://neuro-evm-media.ru
+- https://нейро-эвм-медиа.рф
 
-© 2026 НейроЭВМ
+---
+
+✯ Per Aspera Ad Astra ✯
+
+[dark7samurai](https://github.com/dark7samurai) © 2026 | 18+
+
